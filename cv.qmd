@@ -2,8 +2,6 @@
 title: "CV"
 ---
 
-Last Updated: November 7, 2025.
-
 [⬇️ Download the full CV (PDF)](/assets/CV_Irmer.pdf){.btn .btn-primary target="_blank" rel="noopener"}
 
 <div class="pdf-wrap">
